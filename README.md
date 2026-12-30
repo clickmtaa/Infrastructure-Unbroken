@@ -56,6 +56,47 @@ Its central philosophy is that reliable infrastructure does not happen by accide
 
 ---
 
+## The 13 Learning Modules
+
+### Module 01
+[The Proactive Guide to Stable Windows & Linux Operations](modules/01-proactive-windows-linux-operations.md)
+
+### Module 02
+[Service Delivery & Incident Management](modules/02-service-delivery-incident-management.md)
+
+### Module 03
+[User Identity & Access Management (IAM)](modules/03-identity-access-management.md)
+
+### Module 04
+[Enterprise Network Infrastructure](modules/04-enterprise-network-infrastructure.md)
+
+### Module 05
+[Storage, Backup, and Disaster Recovery](modules/05-storage-backup-disaster-recovery.md)
+
+### Module 06
+[Enterprise Network Operations](modules/06-enterprise-network-operations.md)
+
+### Module 07
+[Monitoring, Alerting, and Automation](modules/07-monitoring-alerting-automation.md)
+
+### Module 08
+[Soft Skills, Communication & Leadership for ICT Professionals](modules/08-soft-skills-communication-leadership.md)
+
+### Module 09
+[Security Operations & Compliance](modules/09-security-operations-compliance.md)
+
+### Module 10
+[Cloud Infrastructure & Hybrid Operations](modules/10-cloud-infrastructure-hybrid-operations.md)
+
+### Module 11
+[IT Service Management (ITSM) & Operational Governance](modules/11-itsm-operational-governance.md)
+
+### Module 12
+[Security Operations & Identity Access Management](modules/12-security-operations-identity-access.md)
+
+### Module 13
+[Cloud Infrastructure & Hybrid Connectivity](modules/13-cloud-infrastructure-hybrid-connectivity.md)
+
 ## Core Operational Philosophy
 
 Infrastructure Unbroken is guided by seven principles:
