@@ -59,7 +59,7 @@ Its central philosophy is that reliable infrastructure does not happen by accide
 ## The 13 Learning Modules
 
 ### Module 01
-[The Proactive Guide to Stable Windows & Linux Operations](modules/01-proactive-windows-linux-operations.md)
+[The Proactive Guide to Stable Windows & Linux Operations](modules/Module 01: The Proactive Guide to Stable Windows & Linux Operations.md)
 
 ### Module 02
 [Service Delivery & Incident Management](modules/02-service-delivery-incident-management.md)
