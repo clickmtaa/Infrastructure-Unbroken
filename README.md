@@ -1,6 +1,6 @@
 # Infrastructure Unbroken
 
-**Compiled by Graham Kasindo**
+**Written by Graham Kasindo**
 
 *Click Mtaa — Smart Learning | Street Thinking*
 
