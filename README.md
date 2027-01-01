@@ -95,7 +95,7 @@ The ICT professional's responsibility therefore extends beyond fixing what is br
 
 ---
 
-**Compiled by Graham Kasindo**
+**written by Graham Kasindo**
 
 **Click Mtaa**
 
